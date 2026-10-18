@@ -4931,16 +4931,6 @@
 		)
 		(uuid "1b20c1fa-3d16-4bef-b099-263be7262e86")
 	)
-	(label "LEDK2"
-		(at 86.36 134.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1f9bde41-d5db-491e-8946-99f890cf7a7a")
-	)
 	(label "DB4"
 		(at 157.48 93.98 0)
 		(effects
@@ -5151,6 +5141,16 @@
 		)
 		(uuid "48f0fe15-cf2e-4435-a341-7418706bd654")
 	)
+	(label "LEDK1"
+		(at 86.36 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c852686-188b-4ae0-bfa4-abb5a13a6d61")
+	)
 	(label "LCD.DB3"
 		(at 129.54 91.44 180)
 		(effects
@@ -5160,6 +5160,16 @@
 			(justify right bottom)
 		)
 		(uuid "50c342e3-7025-420b-8dcf-78117e1e52e4")
+	)
+	(label "LEDK3"
+		(at 86.36 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53610d48-f75d-40e3-a8e3-3992952d8ff1")
 	)
 	(label "LCD.nCS"
 		(at 129.54 50.8 180)
@@ -5190,16 +5200,6 @@
 			(justify left bottom)
 		)
 		(uuid "55930718-4826-4570-a8bc-758ff7ef1574")
-	)
-	(label "LEDK3"
-		(at 86.36 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "56531fa9-4ffa-447a-a60e-d1864a74359a")
 	)
 	(label "LCD.nCS"
 		(at 43.18 73.66 0)
@@ -5310,16 +5310,6 @@
 			(justify right bottom)
 		)
 		(uuid "79159651-0921-4dd2-8fe9-59dcb4d528c7")
-	)
-	(label "LEDK4"
-		(at 86.36 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "819e1b16-b2cd-47ca-ade6-be754bc2a459")
 	)
 	(label "LCD.DB14"
 		(at 129.54 142.24 180)
@@ -5541,6 +5531,16 @@
 		)
 		(uuid "bf64df87-24eb-4524-9558-fbcf677e89df")
 	)
+	(label "LEDK4"
+		(at 86.36 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c054ec61-f12f-4f1f-80ef-60b0f22c7476")
+	)
 	(label "TE"
 		(at 190.5 54.61 180)
 		(effects
@@ -5570,6 +5570,16 @@
 			(justify left bottom)
 		)
 		(uuid "c7ae6cce-cda6-4cef-a0c2-b12299d4eeec")
+	)
+	(label "LEDK2"
+		(at 86.36 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8d81bfe-31d9-4111-acd4-1398e97da6da")
 	)
 	(label "LCD.DB14"
 		(at 43.18 114.3 0)
@@ -5710,16 +5720,6 @@
 			(justify left bottom)
 		)
 		(uuid "ee7e42e9-0c7e-4baf-a1af-0a177add7566")
-	)
-	(label "LEDK1"
-		(at 86.36 132.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "efbb4cb1-6b52-41c5-8127-aa7d4c0d8389")
 	)
 	(label "TE"
 		(at 157.48 48.26 0)
