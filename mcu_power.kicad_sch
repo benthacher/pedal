@@ -5733,16 +5733,6 @@
 		)
 		(uuid "5c01f837-58f4-44a1-807b-3aa3d4a795e7")
 	)
-	(text "VDDLDO"
-		(exclude_from_sim no)
-		(at 200.66 121.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "656d4c0f-5dc2-4017-8ab4-399aedff1dc1")
-	)
 	(text "VDD (21)"
 		(exclude_from_sim no)
 		(at 160.02 121.92 0)
@@ -7420,6 +7410,16 @@
 			(justify left bottom)
 		)
 		(uuid "a16bf668-455c-4bd3-a6c1-0b64d209f4d1")
+	)
+	(label "VDDLDO"
+		(at 193.04 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e1c6303d-253b-482c-ac0f-3a04a75a5596")
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -11640,84 +11640,6 @@
 			(project "pedal"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/ec9ceaed-4365-4ca6-bcb7-e0f9b2f8fe0f/0c55a517-3c51-4b5a-883c-0330083d21b9"
 					(reference "#PWR037")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 193.04 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c494db4d-7df8-44c2-a2db-14fad242a38f")
-		(property "Reference" "#PWR036"
-			(at 193.04 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 193.04 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 193.04 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 193.04 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "87ef2319-2f89-4690-a8cb-afb2f08b5541")
-		)
-		(instances
-			(project "pedal"
-				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/ec9ceaed-4365-4ca6-bcb7-e0f9b2f8fe0f/0c55a517-3c51-4b5a-883c-0330083d21b9"
-					(reference "#PWR036")
 					(unit 1)
 				)
 			)

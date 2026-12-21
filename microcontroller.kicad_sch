@@ -6417,6 +6417,17 @@
 		)
 		(uuid "3714c905-190f-41de-b5bb-d2cae46750ba")
 	)
+	(text "ADC1_INP17"
+		(exclude_from_sim no)
+		(at 43.18 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "38d76d6d-f66d-43a2-b6bb-2087483ffe28")
+	)
 	(text "I2C2_SCL"
 		(exclude_from_sim no)
 		(at 93.98 121.92 0)
@@ -7033,6 +7044,17 @@
 		)
 		(uuid "f66f2077-cc72-45de-937b-59ebfd710fd8")
 	)
+	(text "ADC1_INP16"
+		(exclude_from_sim no)
+		(at 43.18 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f67a5bdd-527a-4568-bd5e-62aafe2168f3")
+	)
 	(text "interrupts all on one\ngpio port so we dont\nconflict with EXTI\ninterrupt lines"
 		(exclude_from_sim no)
 		(at 200.66 60.96 0)
@@ -7093,10 +7115,6 @@
 	(no_connect
 		(at 147.32 111.76)
 		(uuid "19e43029-9d64-4cc1-bcda-419bd132d842")
-	)
-	(no_connect
-		(at 43.18 33.02)
-		(uuid "19ec373b-fdd3-458b-832a-d22cf68a40e8")
 	)
 	(no_connect
 		(at 147.32 45.72)
@@ -7249,10 +7267,6 @@
 	(no_connect
 		(at 93.98 165.1)
 		(uuid "6b93d206-c1a1-4472-9bfe-34006382d793")
-	)
-	(no_connect
-		(at 43.18 35.56)
-		(uuid "6bcbc64f-025f-40a5-8041-2189df1dc257")
 	)
 	(no_connect
 		(at 147.32 114.3)
@@ -8385,6 +8399,16 @@
 		)
 		(uuid "39ad5f78-b23c-4d2d-b49b-4ea2b982db45")
 	)
+	(wire
+		(pts
+			(xy 190.5 160.02) (xy 195.58 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aa590d0-3ceb-419a-8446-81838c1a1017")
+	)
 	(bus
 		(pts
 			(xy 261.62 127) (xy 261.62 137.16)
@@ -8444,6 +8468,16 @@
 			(type default)
 		)
 		(uuid "46832931-4686-4aa2-937a-c0a67d38ebc1")
+	)
+	(wire
+		(pts
+			(xy 27.94 33.02) (xy 43.18 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46e7a2c4-922a-49ea-8981-f2b2aaaf4f78")
 	)
 	(wire
 		(pts
@@ -8714,6 +8748,16 @@
 			(type default)
 		)
 		(uuid "6b32987d-7935-4b11-9d4f-8c0f81db2d15")
+	)
+	(wire
+		(pts
+			(xy 190.5 162.56) (xy 195.58 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f07792b-08fa-40a4-a00f-05cfe840bfee")
 	)
 	(wire
 		(pts
@@ -9297,6 +9341,16 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 35.56) (xy 43.18 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b13c2691-7b1a-4d6f-8e7d-369f314e389c")
+	)
+	(wire
+		(pts
 			(xy 30.48 144.78) (xy 43.18 144.78)
 		)
 		(stroke
@@ -9805,6 +9859,16 @@
 		)
 		(uuid "01922ed7-37bb-492a-ba9f-05f7a9899649")
 	)
+	(label "CC2_SENSE"
+		(at 190.5 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "02c80c8e-3e86-415c-b0aa-016a1796809d")
+	)
 	(label "LCD.DB13"
 		(at 243.84 71.12 0)
 		(effects
@@ -10065,6 +10129,16 @@
 		)
 		(uuid "3257a7ac-3b22-4cf9-9f7d-92f020630af1")
 	)
+	(label "CC2_SENSE"
+		(at 27.94 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3305541f-dba1-46d0-8808-bfce83d8f23d")
+	)
 	(label "LCD.DB3"
 		(at 106.68 35.56 0)
 		(effects
@@ -10194,6 +10268,16 @@
 			(justify right bottom)
 		)
 		(uuid "4ec04f4d-1c76-446f-b89e-9628a416800d")
+	)
+	(label "CC1_SENSE"
+		(at 190.5 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "509d6333-a386-4378-a92e-cafba0c9e3ad")
 	)
 	(label "PEDAL.TX"
 		(at 30.48 144.78 180)
@@ -10584,6 +10668,16 @@
 			(justify right bottom)
 		)
 		(uuid "9943d205-ca28-4b2b-a25a-0c5a4ba32020")
+	)
+	(label "CC1_SENSE"
+		(at 27.94 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9cca0895-b722-42e6-9fd4-4b2524d4800b")
 	)
 	(label "BACKLIGHT_EN"
 		(at 27.94 53.34 180)
@@ -11324,6 +11418,17 @@
 		)
 		(uuid "63225435-4ce8-46ca-94ef-4898c0edfd24")
 	)
+	(hierarchical_label "CC1_SENSE"
+		(shape input)
+		(at 195.58 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "64771dbf-3051-45ba-932a-22728850c860")
+	)
 	(hierarchical_label "CHARGER_nEN"
 		(shape output)
 		(at 261.62 160.02 0)
@@ -11411,6 +11516,17 @@
 			(justify left)
 		)
 		(uuid "bb8ad1f4-4d0a-4d43-9691-5fa4853e2af0")
+	)
+	(hierarchical_label "CC2_SENSE"
+		(shape input)
+		(at 195.58 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d9bc1ca7-4cfc-40fa-a9af-b59d86d3aa1e")
 	)
 	(hierarchical_label "FUEL_GAUGE{I2C}"
 		(shape bidirectional)
@@ -12138,7 +12254,7 @@
 				)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "100nF"
 			(at 139.7407 36.2269 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12181,7 +12297,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15195"
+		(property "LCSC" "C1525"
 			(at 139.7 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -12192,7 +12308,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" "16V"
 			(at 139.7 33.02 90)
 			(hide yes)
 			(show_name no)
