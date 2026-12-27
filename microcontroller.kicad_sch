@@ -6362,17 +6362,6 @@
 		)
 		(uuid "2d82ae04-fe05-47af-8557-6c2ed2cda2f0")
 	)
-	(text "ADC2_INP18\n"
-		(exclude_from_sim no)
-		(at 43.18 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "301b27c0-460e-46e4-8a74-66bb6a89822b")
-	)
 	(text "SPI1_MOSI"
 		(exclude_from_sim no)
 		(at 43.18 88.9 0)
@@ -6669,6 +6658,17 @@
 			(justify right bottom)
 		)
 		(uuid "7aea8a6a-b0a9-403d-873b-37989cccbb82")
+	)
+	(text "ADC2_INP11"
+		(exclude_from_sim no)
+		(at 43.18 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7bb457da-4171-4874-bb70-3294128f5b3b")
 	)
 	(text "FMC_D13"
 		(exclude_from_sim no)
@@ -7437,10 +7437,6 @@
 		(uuid "e3044bf4-e76f-411b-964c-8950dadf04a9")
 	)
 	(no_connect
-		(at 43.18 121.92)
-		(uuid "e50f68db-ecd6-48a2-b5c6-6812b5fb5124")
-	)
-	(no_connect
 		(at 43.18 86.36)
 		(uuid "ea20e9af-0408-45f1-97f3-93f7409bc3be")
 	)
@@ -8129,16 +8125,6 @@
 		)
 		(uuid "1583a051-712c-4154-840f-bd88efbf28d3")
 	)
-	(wire
-		(pts
-			(xy 27.94 43.18) (xy 43.18 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18cf40a9-c67c-46fd-b243-cc4701bb9991")
-	)
 	(bus
 		(pts
 			(xy 261.62 53.34) (xy 261.62 55.88)
@@ -8748,6 +8734,16 @@
 			(type default)
 		)
 		(uuid "6b32987d-7935-4b11-9d4f-8c0f81db2d15")
+	)
+	(wire
+		(pts
+			(xy 27.94 121.92) (xy 43.18 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b7fcbda-2101-4c5b-8780-e61a3a03fdb9")
 	)
 	(wire
 		(pts
@@ -9979,16 +9975,6 @@
 		)
 		(uuid "1b0f99f0-2a2a-4cec-829e-3df51d3c0c58")
 	)
-	(label "INPUT.STICK_X"
-		(at 27.94 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1d271c44-f39b-4263-a35c-0a1db120f75d")
-	)
 	(label "PS_MUX"
 		(at 243.84 152.4 0)
 		(effects
@@ -10409,16 +10395,6 @@
 		)
 		(uuid "644b2e73-2046-48a0-91b3-cd1eb6c226ee")
 	)
-	(label "INPUT.STICK_Y"
-		(at 27.94 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "657bfb78-46f6-4c78-baf6-10295793beab")
-	)
 	(label "PS_MODE"
 		(at 243.84 149.86 0)
 		(effects
@@ -10478,6 +10454,16 @@
 			(justify left bottom)
 		)
 		(uuid "72b4d57a-f1c6-444c-b09d-5cf13ddb26cc")
+	)
+	(label "INPUT.STICK_Y"
+		(at 27.94 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "742d7bbb-adee-431a-ae1f-e70c172cbe71")
 	)
 	(label "FUEL_GAUGE.SDA"
 		(at 30.48 93.98 180)
@@ -11208,6 +11194,16 @@
 			(justify right bottom)
 		)
 		(uuid "e675dc1e-07be-4ce0-83a4-fc733773015e")
+	)
+	(label "INPUT.STICK_X"
+		(at 27.94 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e6cf677e-9d5d-49e9-ae3f-04c32aad26c8")
 	)
 	(label "LCD.DB2"
 		(at 243.84 43.18 0)
