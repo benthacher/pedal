@@ -13945,6 +13945,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C5338266"
+			(at 83.82 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "MP"
 			(uuid "56791f1c-d5c7-4dc4-b46e-1755e3a6e15c")
 		)
