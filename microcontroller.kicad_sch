@@ -214,6 +214,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint_Small"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_Small_0_1"
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_Small_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -6362,17 +6485,6 @@
 		)
 		(uuid "2d82ae04-fe05-47af-8557-6c2ed2cda2f0")
 	)
-	(text "ADC2_INP18\n"
-		(exclude_from_sim no)
-		(at 43.18 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "301b27c0-460e-46e4-8a74-66bb6a89822b")
-	)
 	(text "SPI1_MOSI"
 		(exclude_from_sim no)
 		(at 43.18 88.9 0)
@@ -6416,6 +6528,17 @@
 			(justify left bottom)
 		)
 		(uuid "3714c905-190f-41de-b5bb-d2cae46750ba")
+	)
+	(text "ADC1_INP17"
+		(exclude_from_sim no)
+		(at 43.18 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "38d76d6d-f66d-43a2-b6bb-2087483ffe28")
 	)
 	(text "I2C2_SCL"
 		(exclude_from_sim no)
@@ -6658,6 +6781,17 @@
 			(justify right bottom)
 		)
 		(uuid "7aea8a6a-b0a9-403d-873b-37989cccbb82")
+	)
+	(text "ADC2_INP11"
+		(exclude_from_sim no)
+		(at 43.18 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7bb457da-4171-4874-bb70-3294128f5b3b")
 	)
 	(text "FMC_D13"
 		(exclude_from_sim no)
@@ -7033,6 +7167,17 @@
 		)
 		(uuid "f66f2077-cc72-45de-937b-59ebfd710fd8")
 	)
+	(text "ADC1_INP16"
+		(exclude_from_sim no)
+		(at 43.18 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f67a5bdd-527a-4568-bd5e-62aafe2168f3")
+	)
 	(text "interrupts all on one\ngpio port so we dont\nconflict with EXTI\ninterrupt lines"
 		(exclude_from_sim no)
 		(at 200.66 60.96 0)
@@ -7093,10 +7238,6 @@
 	(no_connect
 		(at 147.32 111.76)
 		(uuid "19e43029-9d64-4cc1-bcda-419bd132d842")
-	)
-	(no_connect
-		(at 43.18 33.02)
-		(uuid "19ec373b-fdd3-458b-832a-d22cf68a40e8")
 	)
 	(no_connect
 		(at 147.32 45.72)
@@ -7199,6 +7340,10 @@
 		(uuid "401ec54d-661e-4669-95c4-ad085adc1c26")
 	)
 	(no_connect
+		(at 43.18 43.18)
+		(uuid "41348013-542b-47d7-8849-9840735fd8a6")
+	)
+	(no_connect
 		(at 43.18 81.28)
 		(uuid "46ca4532-a87d-425b-aebf-4905e11803b9")
 	)
@@ -7249,10 +7394,6 @@
 	(no_connect
 		(at 93.98 165.1)
 		(uuid "6b93d206-c1a1-4472-9bfe-34006382d793")
-	)
-	(no_connect
-		(at 43.18 35.56)
-		(uuid "6bcbc64f-025f-40a5-8041-2189df1dc257")
 	)
 	(no_connect
 		(at 147.32 114.3)
@@ -7421,10 +7562,6 @@
 	(no_connect
 		(at 43.18 101.6)
 		(uuid "e3044bf4-e76f-411b-964c-8950dadf04a9")
-	)
-	(no_connect
-		(at 43.18 121.92)
-		(uuid "e50f68db-ecd6-48a2-b5c6-6812b5fb5124")
 	)
 	(no_connect
 		(at 43.18 86.36)
@@ -8115,16 +8252,6 @@
 		)
 		(uuid "1583a051-712c-4154-840f-bd88efbf28d3")
 	)
-	(wire
-		(pts
-			(xy 27.94 43.18) (xy 43.18 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18cf40a9-c67c-46fd-b243-cc4701bb9991")
-	)
 	(bus
 		(pts
 			(xy 261.62 53.34) (xy 261.62 55.88)
@@ -8174,6 +8301,16 @@
 			(type default)
 		)
 		(uuid "1f121491-67d9-426f-af87-c73279d92b99")
+	)
+	(wire
+		(pts
+			(xy 124.46 162.56) (xy 124.46 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1faf580c-a054-4aff-a615-cd7735a608fb")
 	)
 	(wire
 		(pts
@@ -8385,6 +8522,16 @@
 		)
 		(uuid "39ad5f78-b23c-4d2d-b49b-4ea2b982db45")
 	)
+	(wire
+		(pts
+			(xy 190.5 160.02) (xy 195.58 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aa590d0-3ceb-419a-8446-81838c1a1017")
+	)
 	(bus
 		(pts
 			(xy 261.62 127) (xy 261.62 137.16)
@@ -8444,6 +8591,16 @@
 			(type default)
 		)
 		(uuid "46832931-4686-4aa2-937a-c0a67d38ebc1")
+	)
+	(wire
+		(pts
+			(xy 27.94 33.02) (xy 43.18 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46e7a2c4-922a-49ea-8981-f2b2aaaf4f78")
 	)
 	(wire
 		(pts
@@ -8714,6 +8871,26 @@
 			(type default)
 		)
 		(uuid "6b32987d-7935-4b11-9d4f-8c0f81db2d15")
+	)
+	(wire
+		(pts
+			(xy 27.94 121.92) (xy 43.18 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b7fcbda-2101-4c5b-8780-e61a3a03fdb9")
+	)
+	(wire
+		(pts
+			(xy 190.5 162.56) (xy 195.58 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f07792b-08fa-40a4-a00f-05cfe840bfee")
 	)
 	(wire
 		(pts
@@ -9075,6 +9252,16 @@
 		)
 		(uuid "9aebccc6-3d02-47c3-bce6-199735049e66")
 	)
+	(wire
+		(pts
+			(xy 142.24 185.42) (xy 142.24 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bfeebe7-fa7c-49a8-8c7c-574cab378575")
+	)
 	(bus
 		(pts
 			(xy 261.62 60.96) (xy 261.62 63.5)
@@ -9294,6 +9481,16 @@
 			(type default)
 		)
 		(uuid "b12883b2-eb81-49cc-a88a-5a6dad84b835")
+	)
+	(wire
+		(pts
+			(xy 27.94 35.56) (xy 43.18 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b13c2691-7b1a-4d6f-8e7d-369f314e389c")
 	)
 	(wire
 		(pts
@@ -9805,6 +10002,16 @@
 		)
 		(uuid "01922ed7-37bb-492a-ba9f-05f7a9899649")
 	)
+	(label "CC2_SENSE"
+		(at 190.5 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "02c80c8e-3e86-415c-b0aa-016a1796809d")
+	)
 	(label "LCD.DB13"
 		(at 243.84 71.12 0)
 		(effects
@@ -9914,16 +10121,6 @@
 			(justify left bottom)
 		)
 		(uuid "1b0f99f0-2a2a-4cec-829e-3df51d3c0c58")
-	)
-	(label "INPUT.STICK_X"
-		(at 27.94 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1d271c44-f39b-4263-a35c-0a1db120f75d")
 	)
 	(label "PS_MUX"
 		(at 243.84 152.4 0)
@@ -10065,6 +10262,16 @@
 		)
 		(uuid "3257a7ac-3b22-4cf9-9f7d-92f020630af1")
 	)
+	(label "CC2_SENSE"
+		(at 27.94 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3305541f-dba1-46d0-8808-bfce83d8f23d")
+	)
 	(label "LCD.DB3"
 		(at 106.68 35.56 0)
 		(effects
@@ -10194,6 +10401,16 @@
 			(justify right bottom)
 		)
 		(uuid "4ec04f4d-1c76-446f-b89e-9628a416800d")
+	)
+	(label "CC1_SENSE"
+		(at 190.5 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "509d6333-a386-4378-a92e-cafba0c9e3ad")
 	)
 	(label "PEDAL.TX"
 		(at 30.48 144.78 180)
@@ -10325,16 +10542,6 @@
 		)
 		(uuid "644b2e73-2046-48a0-91b3-cd1eb6c226ee")
 	)
-	(label "INPUT.STICK_Y"
-		(at 27.94 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "657bfb78-46f6-4c78-baf6-10295793beab")
-	)
 	(label "PS_MODE"
 		(at 243.84 149.86 0)
 		(effects
@@ -10394,6 +10601,16 @@
 			(justify left bottom)
 		)
 		(uuid "72b4d57a-f1c6-444c-b09d-5cf13ddb26cc")
+	)
+	(label "INPUT.STICK_Y"
+		(at 27.94 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "742d7bbb-adee-431a-ae1f-e70c172cbe71")
 	)
 	(label "FUEL_GAUGE.SDA"
 		(at 30.48 93.98 180)
@@ -10584,6 +10801,16 @@
 			(justify right bottom)
 		)
 		(uuid "9943d205-ca28-4b2b-a25a-0c5a4ba32020")
+	)
+	(label "CC1_SENSE"
+		(at 27.94 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9cca0895-b722-42e6-9fd4-4b2524d4800b")
 	)
 	(label "BACKLIGHT_EN"
 		(at 27.94 53.34 180)
@@ -11115,6 +11342,16 @@
 		)
 		(uuid "e675dc1e-07be-4ce0-83a4-fc733773015e")
 	)
+	(label "INPUT.STICK_X"
+		(at 27.94 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e6cf677e-9d5d-49e9-ae3f-04c32aad26c8")
+	)
 	(label "LCD.DB2"
 		(at 243.84 43.18 0)
 		(effects
@@ -11324,6 +11561,17 @@
 		)
 		(uuid "63225435-4ce8-46ca-94ef-4898c0edfd24")
 	)
+	(hierarchical_label "CC1_SENSE"
+		(shape input)
+		(at 195.58 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "64771dbf-3051-45ba-932a-22728850c860")
+	)
 	(hierarchical_label "CHARGER_nEN"
 		(shape output)
 		(at 261.62 160.02 0)
@@ -11411,6 +11659,17 @@
 			(justify left)
 		)
 		(uuid "bb8ad1f4-4d0a-4d43-9691-5fa4853e2af0")
+	)
+	(hierarchical_label "CC2_SENSE"
+		(shape input)
+		(at 195.58 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d9bc1ca7-4cfc-40fa-a9af-b59d86d3aa1e")
 	)
 	(hierarchical_label "FUEL_GAUGE{I2C}"
 		(shape bidirectional)
@@ -12138,7 +12397,7 @@
 				)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "100nF"
 			(at 139.7407 36.2269 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12181,7 +12440,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15195"
+		(property "LCSC" "C1525"
 			(at 139.7 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -12192,7 +12451,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" "16V"
 			(at 139.7 33.02 90)
 			(hide yes)
 			(show_name no)
@@ -15418,6 +15677,243 @@
 			(project "pedal"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/ec9ceaed-4365-4ca6-bcb7-e0f9b2f8fe0f"
 					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 142.24 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae8c6643-1262-46c2-bff2-c8ef4b6c4d4c")
+		(property "Reference" "TP44"
+			(at 143.51 186.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 143.51 189.2299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "custom:tp"
+			(at 147.32 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 142.24 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0508115-536b-4a4f-aa29-79594abc43be")
+		)
+		(instances
+			(project "pedal"
+				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/ec9ceaed-4365-4ca6-bcb7-e0f9b2f8fe0f"
+					(reference "TP44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 124.46 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b1b646ff-9431-4bf2-9bf7-cd5d7e49e98c")
+		(property "Reference" "#PWR0209"
+			(at 124.46 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 124.46 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 124.46 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aba127d9-21b0-4d76-a04a-ccb68bcf87f8")
+		)
+		(instances
+			(project "pedal"
+				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/ec9ceaed-4365-4ca6-bcb7-e0f9b2f8fe0f"
+					(reference "#PWR0209")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 124.46 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b5dcab1f-fe40-48f2-91fa-dc55583b1b01")
+		(property "Reference" "TP43"
+			(at 125.73 161.2899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 125.73 163.8299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "custom:tp"
+			(at 129.54 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 124.46 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3d2197e-8571-45eb-8887-8bb87c6b3232")
+		)
+		(instances
+			(project "pedal"
+				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/ec9ceaed-4365-4ca6-bcb7-e0f9b2f8fe0f"
+					(reference "TP43")
 					(unit 1)
 				)
 			)

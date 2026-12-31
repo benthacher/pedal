@@ -827,7 +827,7 @@
 				)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "100nF"
 			(at 139.7 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -870,7 +870,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15195"
+		(property "LCSC" "C1525"
 			(at 134.62 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -881,7 +881,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50V"
+		(property "Voltage" "16V"
 			(at 134.62 106.68 90)
 			(hide yes)
 			(show_name no)
