@@ -162,7 +162,7 @@
         "min_track_width": 0.0762,
         "min_via_annular_width": 0.075,
         "min_via_diameter": 0.35,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -787,7 +787,7 @@
         "uuid": "e2443317-b83f-4e66-ac79-3186c6d613f3"
       }
     ],
-    "used_designators": "#PWR18,#PWR27,#PWR36,#PWR126,#PWR129,#PWR174-202,C50,C57,C62-64,C76-84,CN1,J11,R28-32,R55-57,U16-17,U19-28",
+    "used_designators": "#PWR18,#PWR27,#PWR36,#PWR126,#PWR129,#PWR174-209,C50,C57,C62-64,C76-84,CN1,J11,R28-32,R55-57,TP1-44,U16-17,U19-28",
     "variants": []
   },
   "sheets": [
