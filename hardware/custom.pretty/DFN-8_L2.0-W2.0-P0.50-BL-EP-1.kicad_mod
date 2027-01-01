@@ -28,7 +28,7 @@
 	(fp_line (start -1.00 -1.00) (end 1.00 -1.00) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 1.00 -1.00) (end 1.00 1.00) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 1.00 1.00) (end -1.00 1.00) (layer F.CrtYd) (width 0.05))
-	(model "/mnt/c/Users/Ben/Projects/kicad/pedal/tmp_lib/custom.3dshapes/DFN-8_L2.0-W2.0-P0.50-BL-EP-1.wrl"
+	(model "/mnt/c/Users/Ben/Projects/kicad/gbmfx/tmp_lib/custom.3dshapes/DFN-8_L2.0-W2.0-P0.50-BL-EP-1.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

@@ -517,7 +517,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "pedal.kicad_pro",
+    "filename": "gbmfx.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -595,7 +595,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "pedal.stl",
+      "step": "gbmfx.stl",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -782,7 +782,7 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "pedal.kicad_sch",
+        "filename": "gbmfx.kicad_sch",
         "name": "Root",
         "uuid": "e2443317-b83f-4e66-ac79-3186c6d613f3"
       }

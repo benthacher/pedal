@@ -814,7 +814,7 @@
 			(uuid "9827d170-e598-47b6-bf4d-1985b7f201e1")
 		)
 		(embedded_fonts no)
-		(model "/home/ben/Projects/embedded/pedal/pedal/tmp_lib/custom.3dshapes/AUDIO-SMD_PJ-342-141.wrl"
+		(model "/home/ben/Projects/embedded/gbmfx/gbmfx/tmp_lib/custom.3dshapes/AUDIO-SMD_PJ-342-141.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1559,7 +1559,7 @@
 			(uuid "561b1115-5c20-42e1-9943-d86a4cfb332d")
 		)
 		(embedded_fonts no)
-		(model "/home/ben/Projects/embedded/pedal/pedal/tmp_lib/custom.3dshapes/SW-SMD_L4.7-W3.5-H1.9-P3.35-EH.wrl"
+		(model "/home/ben/Projects/embedded/gbmfx/gbmfx/tmp_lib/custom.3dshapes/SW-SMD_L4.7-W3.5-H1.9-P3.35-EH.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2574,7 +2574,7 @@
 			(uuid "e231049d-71ad-4e33-9001-c183dffdc3af")
 		)
 		(embedded_fonts no)
-		(model "/home/ben/Projects/embedded/pedal/pedal/tmp_lib/custom.3dshapes/SW-SMD_4P-L4.5-W4.5-P3.50-LS5.0.wrl"
+		(model "/home/ben/Projects/embedded/gbmfx/gbmfx/tmp_lib/custom.3dshapes/SW-SMD_4P-L4.5-W4.5-P3.50-LS5.0.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8655,7 +8655,7 @@
 			(uuid "8dde7706-7b98-48f7-b406-0a6ea7838d62")
 		)
 		(embedded_fonts no)
-		(model "/home/ben/Projects/embedded/pedal/pedal/tmp_lib/custom.3dshapes/SW-SMD_4P-L4.5-W4.5-P3.50-LS5.0.wrl"
+		(model "/home/ben/Projects/embedded/gbmfx/gbmfx/tmp_lib/custom.3dshapes/SW-SMD_4P-L4.5-W4.5-P3.50-LS5.0.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9084,7 +9084,7 @@
 			(uuid "877d98bd-667d-47d1-b679-619010333a57")
 		)
 		(embedded_fonts no)
-		(model "/home/ben/Projects/embedded/pedal/pedal/tmp_lib/custom.3dshapes/SW-SMD_L4.7-W3.5-H1.9-P3.35-EH.wrl"
+		(model "/home/ben/Projects/embedded/gbmfx/gbmfx/tmp_lib/custom.3dshapes/SW-SMD_L4.7-W3.5-H1.9-P3.35-EH.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11980,7 +11980,7 @@
 			(uuid "48682bf2-9626-42d1-8957-df035c9d2dda")
 		)
 		(embedded_fonts no)
-		(model "/home/ben/Projects/embedded/pedal/pedal/tmp_lib/custom.3dshapes/AUDIO-SMD_PJ-342-141.wrl"
+		(model "/home/ben/Projects/embedded/gbmfx/gbmfx/tmp_lib/custom.3dshapes/AUDIO-SMD_PJ-342-141.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20550,7 +20550,7 @@
 			(uuid "1853ed9d-d9fd-4dd8-a8f9-a3d07de39c6a")
 		)
 		(embedded_fonts no)
-		(model "/home/ben/Projects/embedded/pedal/pedal/tmp_lib/custom.3dshapes/SW-SMD_4P-L4.5-W4.5-P3.50-LS5.0.wrl"
+		(model "/home/ben/Projects/embedded/gbmfx/gbmfx/tmp_lib/custom.3dshapes/SW-SMD_4P-L4.5-W4.5-P3.50-LS5.0.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21571,7 +21571,7 @@
 			(uuid "47f75a2f-dec5-4bc0-aaf3-3ddb7f6bb595")
 		)
 		(embedded_fonts no)
-		(model "/home/ben/Projects/embedded/pedal/pedal/tmp_lib/custom.3dshapes/AUDIO-SMD_PJ-342-141.wrl"
+		(model "/home/ben/Projects/embedded/gbmfx/gbmfx/tmp_lib/custom.3dshapes/AUDIO-SMD_PJ-342-141.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23233,7 +23233,7 @@
 			(uuid "df62dae4-5504-496b-91b2-60aec1f73ad8")
 		)
 		(embedded_fonts no)
-		(model "/home/ben/Projects/embedded/pedal/pedal/tmp_lib/custom.3dshapes/SW-SMD_4P-L4.5-W4.5-P3.50-LS5.0.wrl"
+		(model "/home/ben/Projects/embedded/gbmfx/gbmfx/tmp_lib/custom.3dshapes/SW-SMD_4P-L4.5-W4.5-P3.50-LS5.0.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26130,7 +26130,7 @@
 			(uuid "0334c03f-013f-4934-8617-1ac8566b988e")
 		)
 		(embedded_fonts no)
-		(model "/home/ben/Projects/embedded/pedal/pedal/tmp_lib/custom.3dshapes/SW-SMD_MK-11C04-G013.wrl"
+		(model "/home/ben/Projects/embedded/gbmfx/gbmfx/tmp_lib/custom.3dshapes/SW-SMD_MK-11C04-G013.wrl"
 			(offset
 				(xyz 0 0 0)
 			)

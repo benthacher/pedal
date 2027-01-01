@@ -1488,7 +1488,7 @@
 			(uuid "2a4aa49a-53f3-4228-953c-5bbd3f5cc7f4")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "TP29")
 					(unit 1)
@@ -1566,7 +1566,7 @@
 			(uuid "2000563d-0732-4a59-91cf-a3357ee80734")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "#PWR041")
 					(unit 1)
@@ -1725,7 +1725,7 @@
 			(uuid "64734ab5-8a7b-40f7-a1f2-6a51b508dd5a")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "U10")
 					(unit 1)
@@ -1802,7 +1802,7 @@
 			(uuid "b311a5ca-dc82-44d6-8b82-e2c5851a7c27")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "#PWR0207")
 					(unit 1)
@@ -1880,7 +1880,7 @@
 			(uuid "9925e51b-5fca-4dbb-926f-990f3cdddfaa")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "#PWR045")
 					(unit 1)
@@ -1960,7 +1960,7 @@
 			(uuid "70dfdf0b-f447-4977-92c6-d90921600b17")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "TP33")
 					(unit 1)
@@ -2040,7 +2040,7 @@
 			(uuid "b3bd91cc-6a41-4dbf-beee-f82c2d3fa481")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "TP28")
 					(unit 1)
@@ -2118,7 +2118,7 @@
 			(uuid "d51d8005-f4b8-4975-bad6-a52d7cc034bf")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "#PWR040")
 					(unit 1)
@@ -2198,7 +2198,7 @@
 			(uuid "de25b689-8ffc-4b16-9088-6ad947af8e78")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "TP31")
 					(unit 1)
@@ -2278,7 +2278,7 @@
 			(uuid "d1552995-4b10-499c-8492-2e4551b09b1a")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "TP32")
 					(unit 1)
@@ -2356,7 +2356,7 @@
 			(uuid "9caf64d7-8ae1-43f2-86fc-70f2ae8ef35b")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "#PWR038")
 					(unit 1)
@@ -2460,7 +2460,7 @@
 			(uuid "d3cb49be-d432-4558-8f1e-53498ad5aec2")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "C45")
 					(unit 1)
@@ -2540,7 +2540,7 @@
 			(uuid "bd7a7b37-f687-4bf6-a65b-4447b69f3a3a")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "TP34")
 					(unit 1)
@@ -2620,7 +2620,7 @@
 			(uuid "cca07145-3be2-414d-9a67-a6de5f1bab7e")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "TP30")
 					(unit 1)
@@ -2712,7 +2712,7 @@
 			(uuid "b2104bf4-fdd5-4cc9-9ef4-f268abca2c32")
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3/7f612fa3-18e6-43f4-b105-f1a245bcec90"
 					(reference "C19")
 					(unit 1)

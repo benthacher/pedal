@@ -294,7 +294,7 @@
 			)
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3"
 					(page "8")
 				)
@@ -450,7 +450,7 @@
 			)
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3"
 					(page "3")
 				)
@@ -526,7 +526,7 @@
 			)
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3"
 					(page "6")
 				)
@@ -642,7 +642,7 @@
 			)
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3"
 					(page "7")
 				)
@@ -928,7 +928,7 @@
 			)
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3"
 					(page "2")
 				)
@@ -994,7 +994,7 @@
 			)
 		)
 		(instances
-			(project "pedal"
+			(project "gbmfx"
 				(path "/e2443317-b83f-4e66-ac79-3186c6d613f3"
 					(page "4")
 				)
