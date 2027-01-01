@@ -328,7 +328,7 @@
 		(uuid "7abc266a-64cc-4047-a4c2-872e2bd1127a")
 	)
 	(embedded_fonts no)
-	(model "/home/ben/Projects/embedded/pedal/pedal/tmp_lib/custom.3dshapes/SW-SMD_4P-L4.5-W4.5-P3.50-LS5.0.wrl"
+	(model "/home/ben/Projects/embedded/gbmfx/gbmfx/tmp_lib/custom.3dshapes/SW-SMD_4P-L4.5-W4.5-P3.50-LS5.0.wrl"
 		(offset
 			(xyz 0 0 0)
 		)
