@@ -1,3 +1,5 @@
+INCLUDE shared_memory.x
+
 MEMORY
 {
     FLASH    : ORIGIN = 0x08100000, LENGTH = 1024K /* BANK_2 */

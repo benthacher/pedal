@@ -8,6 +8,7 @@ use rtt_target::{rprintln, rtt_init_print};
 
 mod clock_config;
 
+#[unsafe(link_section = ".sram3.embassy_shared_data")]
 static SHARED_DATA: MaybeUninit<embassy_stm32::SharedData> = MaybeUninit::uninit();
 
 #[embassy_executor::main]
