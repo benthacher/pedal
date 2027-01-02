@@ -1,0 +1,5 @@
+MEMORY
+{
+    FLASH    : ORIGIN = 0x08100000, LENGTH = 1024K /* BANK_2 */
+    RAM      : ORIGIN = 0x10000000, LENGTH = 128K  /* SRAM1 */
+}
