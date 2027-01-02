@@ -410,9 +410,14 @@ dependencies = [
  "cortex-m-rt",
  "embassy-executor",
  "embassy-stm32",
+ "gbmfx_shared",
  "panic-rtt-target",
  "rtt-target",
 ]
+
+[[package]]
+name = "gbmfx_shared"
+version = "0.1.0"
 
 [[package]]
 name = "generator"

@@ -6,6 +6,7 @@ use embassy_executor::Spawner;
 use panic_rtt_target as _;
 use rtt_target::{rprintln, rtt_init_print};
 
+#[unsafe(link_section = ".sram3.embassy_shared_data")]
 static SHARED_DATA: MaybeUninit<embassy_stm32::SharedData> = MaybeUninit::uninit();
 
 #[embassy_executor::main]
