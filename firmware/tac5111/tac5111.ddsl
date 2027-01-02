@@ -1,0 +1,16 @@
+device Tac5111 {
+    // using u16 here since the TAC5111 has banked registers it separates into pages
+    // MSB is the page number, LSB is the register address within the page
+    register-address-type: u16,
+    default-access: RW,
+
+    /// Software reset
+    register SwReset {
+        address: 0x0001,
+        fields: fieldset _ {
+            size-bytes: 1,
+            field sw_reset 0,
+        },
+    },
+
+}

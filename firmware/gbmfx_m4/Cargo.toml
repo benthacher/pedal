@@ -16,6 +16,7 @@ embassy-stm32 = { version = "0.6.0", features = [
     "unstable-pac",
 ] }
 cortex-m = { version = "0.7.10", features = ["critical-section-single-core"] }
+tac5111 = { path = "../tac5111" }
 
 [build-dependencies]
 gbmfx_shared = { path = "../gbmfx_shared" }
